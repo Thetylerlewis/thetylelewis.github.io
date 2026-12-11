@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tyler J. Lewis — public relations, policy, political strategy, and community impact.">
+  <title>Tyler J. Lewis | Public Relations, Policy & Strategy</title>
+  <style>
+    :root {
+      --ink: #171714; --paper: #f5f1e8; --muted: #77736a;
+      --gold: #b38a45; --line: rgba(23,23,20,.16); --white: #fffdf8;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--sans); line-height: 1.6; }
+    a { color: inherit; text-decoration: none; }
+    a:hover { color: var(--gold); }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin: auto; }
+    header { position: sticky; top: 0; z-index: 10; background: rgba(245,241,232,.93); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+    nav { min-height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { font-family: var(--serif); font-size: 1.15rem; font-weight: bold; letter-spacing: .02em; }
+    .navlinks { display: flex; flex-wrap: wrap; gap: 22px; font-size: .78rem; text-transform: uppercase; letter-spacing: .12em; }
+    .eyebrow { color: var(--gold); font-size: .72rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+    .hero { padding: 112px 0 100px; display: grid; grid-template-columns: 1.35fr .65fr; align-items: end; gap: 64px; }
+    h1 { font: 500 clamp(3.5rem, 8vw, 7.3rem)/.94 var(--serif); letter-spacing: -.055em; margin: 22px 0 28px; }
+    h1 span { color: var(--gold); font-style: italic; }
+    .intro { max-width: 650px; color: #4e4a43; font-size: 1.08rem; }
+    .hero-note { border-left: 1px solid var(--gold); padding: 10px 0 10px 24px; color: var(--muted); font: italic 1.3rem/1.5 var(--serif); }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 34px; }
+    .btn { display: inline-block; border: 1px solid var(--ink); padding: 13px 19px; font-size: .76rem; text-transform: uppercase; letter-spacing: .12em; transition: .2s; }
+    .btn.primary { background: var(--ink); color: var(--paper); }
+    .btn:hover { background: var(--gold); border-color: var(--gold); color: white; }
+    section { padding: 88px 0; border-top: 1px solid var(--line); }
+    .section-head { display: grid; grid-template-columns: .35fr 1fr; gap: 36px; margin-bottom: 42px; }
+    .section-head h2 { font: 500 clamp(2.4rem, 5vw, 4rem)/1 var(--serif); letter-spacing: -.04em; margin: 0; }
+    .section-head p { color: var(--muted); max-width: 620px; margin: 14px 0 0; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+    .about-grid p { margin-top: 0; color: #4e4a43; }
+    .quote { font: italic 1.8rem/1.35 var(--serif); border-left: 2px solid var(--gold); padding-left: 24px; }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+    .card { background: var(--paper); padding: 30px; min-height: 220px; }
+    .card .tag { color: var(--gold); text-transform: uppercase; letter-spacing: .16em; font-size: .68rem; font-weight: 700; }
+    .card h3 { font: 500 1.7rem/1.15 var(--serif); margin: 16px 0 12px; }
+    .card p { color: #5d5951; margin: 0; }
+    .timeline { border-top: 1px solid var(--line); }
+    .item { display: grid; grid-template-columns: .35fr 1fr; gap: 36px; padding: 25px 0; border-bottom: 1px solid var(--line); }
+    .item time { color: var(--gold); font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; }
+    .item h3 { font: 500 1.45rem var(--serif); margin: 0 0 6px; }
+    .item p { color: #5d5951; margin: 0; max-width: 720px; }
+    .statement { background: var(--ink); color: var(--paper); padding: 78px 0; }
+    .statement p { font: 500 clamp(2rem, 4vw, 3.6rem)/1.2 var(--serif); max-width: 900px; margin: 0; }
+    .statement span { color: #d1ad70; font-style: italic; }
+    .contact { display: flex; align-items: end; justify-content: space-between; gap: 30px; }
+    .contact h2 { font: 500 clamp(2.8rem, 6vw, 5rem)/.98 var(--serif); margin: 12px 0; }
+    footer { border-top: 1px solid var(--line); padding: 24px 0; color: var(--muted); font-size: .75rem; display: flex; justify-content: space-between; gap: 20px; }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 32px, 600px); }
+      nav { align-items: flex-start; flex-direction: column; padding: 17px 0; }
+      .navlinks { gap: 12px 16px; font-size: .68rem; }
+      .hero { padding: 76px 0; grid-template-columns: 1fr; gap: 34px; }
+      .hero-note { max-width: 420px; }
+      .section-head, .about-grid, .item { grid-template-columns: 1fr; gap: 16px; }
+      section { padding: 64px 0; }
+      .cards { grid-template-columns: 1fr; }
+      .contact, footer { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main navigation">
+    <a class="brand" href="#top">Tyler J. Lewis</a>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#work">Work</a><a href="#leadership">Leadership</a><a href="#focus">Focus</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <div class="eyebrow">Public relations · Policy · Political strategy</div>
+      <h1>Ideas into<br><span>impact.</span></h1>
+      <p class="intro">I’m Tyler J. Lewis, a public relations and political science student at North Carolina A&amp;T State University. I’m interested in the work that connects people, policy, and power, and in using communication and strategy to make public institutions work better for the communities they serve.</p>
+      <div class="actions">
+        <a class="btn primary" href="#work">Explore my work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <aside class="hero-note">“We are the authors of our own story.”<br><span style="font: .72rem var(--sans); color:var(--muted); letter-spacing:.12em; text-transform:uppercase;">A guiding idea</span></aside>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">01 / About</div>
+        <div><h2>Communication is how change moves.</h2></div>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>My academic path brings together two fields that are often treated separately: public relations and political science. One teaches me how people understand stories, institutions, and messages. The other helps me examine how decisions are made, whose interests are represented, and how policy shapes everyday life.</p>
+          <p>Across campus leadership, advocacy, public policy, and community-based work, I have looked for opportunities to turn that combination into practical impact. I’m especially drawn to political strategy, campaigns, voting rights, and bold policy ideas that expand opportunity.</p>
+        </div>
+        <div class="quote">I want to help shape the conversation, build the strategy, and do the work that moves good ideas forward.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">02 / Experience</div>
+        <div><h2>Work at the intersection.</h2><p>Selected experiences across public policy, campaigns, advocacy, and communications.</p></div>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="tag">Public policy</div><h3>Lumina Foundation</h3><p>Public Policy Intern. Contributed research and analysis on artificial intelligence in higher education, accreditation, and the policy landscape affecting postsecondary opportunity.</p></article>
+        <article class="card"><div class="tag">Campaign training</div><h3>National Democratic Training Committee</h3><p>Training Curriculum Design Intern. Supported the development of learning resources for people building skills and capacity in the campaign space.</p></article>
+        <article class="card"><div class="tag">Public service</div><h3>Harris County / Rodney Ellis Precinct One</h3><p>Worked in a public-service environment, gaining exposure to local government, constituent-focused work, and community priorities.</p></article>
+        <article class="card"><div class="tag">Civic leadership</div><h3>UNC Association of Student Governments</h3><p>As Vice President of Social &amp; Strategic Innovation, I work on student-centered initiatives, shared governance, civic engagement, and collaboration across the UNC system.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="leadership">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">03 / Leadership</div>
+        <div><h2>Building with community.</h2><p>Leadership means creating room for other people to learn, contribute, and lead.</p></div>
+      </div>
+      <div class="timeline">
+        <div class="item"><time>Founder &amp; CEO</time><div><h3>Black Boy Diary</h3><p>Founded a youth-centered nonprofit focused on service, advocacy, leadership, mentorship, and creative expression. Its guiding belief is that young people should have the tools and support to shape their own stories and strengthen their communities.</p></div></div>
+        <div class="item"><time>Campus advocacy</time><div><h3>Planned Parenthood Generation Action at NC A&amp;T</h3><p>Helped establish and lead a student organization focused on reproductive freedom, education, and student engagement.</p></div></div>
+        <div class="item"><time>Student government</time><div><h3>UNC Association of Student Governments</h3><p>Helped advance strategic and social innovation initiatives, student advocacy, and stronger connections among student, faculty, and staff governance.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="statement"><div class="wrap"><p>My goal is not simply to talk about change. It is to help <span>organize it, communicate it, and make it real.</span></p></div></div>
+
+  <section id="focus">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">04 / Areas of focus</div>
+        <div><h2>Questions worth working on.</h2></div>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="tag">Democracy</div><h3>Voting rights &amp; civic participation</h3><p>Making participation more accessible and ensuring communities have a meaningful voice in decisions that affect them.</p></article>
+        <article class="card"><div class="tag">Public leadership</div><h3>Political strategy &amp; campaigns</h3><p>Connecting strong messages, thoughtful organizing, and practical campaign strategy to build public support for change.</p></article>
+        <article class="card"><div class="tag">Policy</div><h3>Education &amp; opportunity</h3><p>Exploring how public policy can expand access, strengthen institutions, and address inequities in education and economic opportunity.</p></article>
+        <article class="card"><div class="tag">Technology &amp; society</div><h3>AI, media &amp; public trust</h3><p>Examining how emerging technology and communication shape public life, democratic participation, and the communities most affected by policy decisions.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact">
+      <div><div class="eyebrow">05 / Contact</div><h2>Let’s make<br>something matter.</h2><p style="color:var(--muted);max-width:520px;">For opportunities, collaborations, speaking, or conversation, connect with me through the links below.</p></div>
+      <div class="actions">
+        <!-- Replace the placeholder links below with your real profile URLs and email. -->
+        <a class="btn primary" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="mailto:YOUR_EMAIL@example.com">Email</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>© <span id="year"></span> Tyler J. Lewis</span><span>Built with purpose.</span></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
